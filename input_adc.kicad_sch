@@ -7989,7 +7989,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 144.272 68.834 90)
 			(effects
 				(font
@@ -9094,7 +9094,7 @@
 		(at 113.03 30.48 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "151e5b4a-44a0-4892-bc25-ceab5fb6f5cf")
@@ -9143,8 +9143,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 113.03 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 115.57 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9161,7 +9170,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 113.03 30.48 0)
 			(effects
 				(font
@@ -9170,7 +9179,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 113.03 30.48 0)
 			(effects
 				(font
@@ -9350,7 +9359,7 @@
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(dnp yes)
 		(uuid "1d0c4fef-2d09-4fd4-b7fd-d24877dc8aa6")
@@ -9878,7 +9887,7 @@
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(dnp yes)
 		(uuid "281b94ec-7237-42e1-ab72-9604e8019869")
@@ -10092,7 +10101,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 144.272 66.04 90)
 			(effects
 				(font
@@ -11949,7 +11958,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 183.642 66.04 90)
 			(effects
 				(font
@@ -14492,7 +14501,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 169.672 66.04 90)
 			(effects
 				(font
@@ -16223,7 +16232,7 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "8eb69014-584b-47a6-99f8-44bb6352a265")
@@ -18165,7 +18174,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 169.672 68.58 90)
 			(effects
 				(font
@@ -23524,7 +23533,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 183.642 68.58 90)
 			(effects
 				(font
@@ -24254,7 +24263,7 @@
 		(at 113.03 101.6 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "fcc87b29-8099-41eb-aee7-1ae898d3df40")
@@ -24303,8 +24312,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 113.03 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 115.57 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24321,7 +24339,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 113.03 101.6 0)
 			(effects
 				(font
@@ -24330,7 +24348,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 113.03 101.6 0)
 			(effects
 				(font

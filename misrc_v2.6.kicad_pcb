@@ -5073,7 +5073,7 @@
 		(path "/4e825a2a-0fd9-41a9-8a1f-42253897d8ec")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr through_hole dnp)
+		(attr through_hole dnp exclude_from_bom exclude_from_pos_files)
 		(fp_line
 			(start 25.98 0)
 			(end 25.98 1.99)
@@ -7477,7 +7477,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "2154a172-b617-4ab2-978b-ce265cc899fc")
@@ -8060,7 +8060,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "62f670aa-0feb-43c4-b0a7-b00b06060b50")
@@ -8473,7 +8473,7 @@
 		(path "/af574034-97ba-484d-b540-fb5d4ebb43b6")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr exclude_from_pos_files dnp)
+		(attr exclude_from_pos_files dnp exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -9004,7 +9004,7 @@
 		(path "/53688ea3-ee10-457c-bfac-1012517df379")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom exclude_from_pos_files)
 		(fp_line
 			(start -1.46 -1.26)
 			(end -1.46 1.26)
@@ -11120,7 +11120,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "bf388ff3-94ec-464a-9735-42b75e13c84b")
@@ -20963,7 +20963,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "f4bb69ee-460e-4879-877f-de32ffd1ebb0")
@@ -23061,7 +23061,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "81e95c99-c153-4bbb-974c-20b1b86dd167")
@@ -25471,7 +25471,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "d5971bf7-e8db-4ce8-8423-daa398a7bbe1")
@@ -27553,7 +27553,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "f53d537f-b6a1-4924-8c8d-efc2fc5784e7")
@@ -28555,7 +28555,7 @@
 		(path "/f3827713-3b6b-4193-bf1c-3910c26c6fe9/8eb69014-584b-47a6-99f8-44bb6352a265")
 		(sheetname "/Input_ADC_CH2/")
 		(sheetfile "input_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -1.415748 2.61)
 			(end 1.415748 2.61)
@@ -30022,7 +30022,7 @@
 		(path "/5560820a-0994-47e8-93e1-f32f9a5202bb")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr exclude_from_pos_files dnp)
+		(attr exclude_from_pos_files dnp exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -31298,7 +31298,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31309,6 +31309,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 0 1.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -31324,7 +31333,7 @@
 				)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31337,7 +31346,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31380,7 +31389,7 @@
 		(path "/f3827713-3b6b-4193-bf1c-3910c26c6fe9/151e5b4a-44a0-4892-bc25-ceab5fb6f5cf")
 		(sheetname "/Input_ADC_CH2/")
 		(sheetfile "input_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -34455,7 +34464,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34466,6 +34475,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 0 1.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -34481,7 +34499,7 @@
 				)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34494,7 +34512,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34537,7 +34555,7 @@
 		(path "/56b32eea-16d3-46c8-8e85-f12b91596617/297416c2-6899-494b-b514-9f56edb65fd3")
 		(sheetname "/Input_ADC_CH1/")
 		(sheetfile "input_adc_CH1.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -35602,7 +35620,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35613,6 +35631,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 0 1.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -35628,7 +35655,7 @@
 				)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35641,7 +35668,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35684,7 +35711,7 @@
 		(path "/56b32eea-16d3-46c8-8e85-f12b91596617/2419bcbc-e738-43ef-ad76-49421e5f20e7")
 		(sheetname "/Input_ADC_CH1/")
 		(sheetfile "input_adc_CH1.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -38981,7 +39008,7 @@
 		(path "/fe29b96b-934c-4a60-b80e-c1ab020a5566")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr through_hole dnp)
+		(attr through_hole dnp exclude_from_bom exclude_from_pos_files)
 		(fp_line
 			(start 22.98 1.99)
 			(end 22.98 3.98)
@@ -45167,7 +45194,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "cae7c973-7e2d-4b4c-9611-609ff330004e")
@@ -46401,7 +46428,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "4650d22f-a3c5-447b-8a33-2e36b1e20219")
@@ -49534,7 +49561,7 @@
 		(path "/56b32eea-16d3-46c8-8e85-f12b91596617/71e0e3a8-6ce9-4edc-870d-7c7f37e1b5cd")
 		(sheetname "/Input_ADC_CH1/")
 		(sheetfile "input_adc_CH1.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -1.415748 2.61)
 			(end 1.415748 2.61)
@@ -50655,7 +50682,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50666,6 +50693,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 0 1.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -50681,7 +50717,7 @@
 				)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50694,7 +50730,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50737,7 +50773,7 @@
 		(path "/f3827713-3b6b-4193-bf1c-3910c26c6fe9/fcc87b29-8099-41eb-aee7-1ae898d3df40")
 		(sheetname "/Input_ADC_CH2/")
 		(sheetfile "input_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -54389,7 +54425,7 @@
 		(path "/2af6bb03-4037-4e08-a594-8faef3f66a53")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr exclude_from_pos_files dnp)
+		(attr exclude_from_pos_files dnp exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -57830,7 +57866,7 @@
 		(path "/d4e72003-0576-4509-bd3c-80dc06c413a8")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom exclude_from_pos_files)
 		(fp_line
 			(start 2.76 -1.86)
 			(end 2.76 1.86)
@@ -63837,7 +63873,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "e2fd45a3-c5e4-4c83-a68f-6ee827f2ea89")
@@ -66178,7 +66214,7 @@
 		(path "/6e639087-433d-469d-b09c-f7f2d88899d8")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr exclude_from_pos_files dnp)
+		(attr exclude_from_pos_files dnp exclude_from_bom)
 		(fp_circle
 			(center 0 0)
 			(end 3.2 0)
@@ -74755,7 +74791,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "81d69ae7-38ba-4e23-8854-f044d46eabb6")
@@ -75048,7 +75084,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 0 2.05 0)
 			(layer "F.Fab")
 			(uuid "cc750063-350e-4c55-8eef-f62a56dd57a4")
@@ -78910,7 +78946,7 @@
 		(path "/fc81ad68-208e-45b8-95bb-d3638726cdcc")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr exclude_from_pos_files dnp)
+		(attr exclude_from_pos_files dnp exclude_from_bom)
 		(fp_poly
 			(pts
 				(xy 0.075651 -7.478297) (xy 1.743917 -8.067097) (xy 0.075651 -7.478297)
@@ -93695,7 +93731,7 @@
 		(path "/07b85357-1780-4b3f-b9f1-20d375c30c9c/762ea57d-92ae-4014-9423-47148c5c1656")
 		(sheetname "/Audio_ADC/")
 		(sheetfile "audio_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -95420,7 +95456,7 @@
 		(path "/07b85357-1780-4b3f-b9f1-20d375c30c9c/9985f180-1619-43a8-a515-4110eb84e5b7")
 		(sheetname "/Audio_ADC/")
 		(sheetfile "audio_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -96944,7 +96980,7 @@
 		(path "/78eac43d-a9fd-41aa-a8b1-5f9a0573b3f3")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr through_hole dnp)
+		(attr through_hole dnp exclude_from_bom exclude_from_pos_files)
 		(fp_poly
 			(pts
 				(xy 0.036187 -2.858355) (xy 0.089931 -2.921) (xy 0.017185 -2.993527) (xy -0.124368 -3.032457) (xy -0.292768 -3.018654)
@@ -98613,7 +98649,7 @@
 		(path "/07b85357-1780-4b3f-b9f1-20d375c30c9c/a6eb8105-430b-4150-a0bc-d48a8bdfd773")
 		(sheetname "/Audio_ADC/")
 		(sheetfile "audio_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -101526,7 +101562,7 @@
 		(path "/07b85357-1780-4b3f-b9f1-20d375c30c9c/e13a3898-ba59-4c1b-98dc-4c3637bf31b1")
 		(sheetname "/Audio_ADC/")
 		(sheetfile "audio_adc.kicad_sch")
-		(attr smd dnp)
+		(attr smd dnp exclude_from_bom)
 		(fp_line
 			(start -0.14058 -0.51)
 			(end 0.14058 -0.51)
@@ -106468,7 +106504,7 @@
 		(path "/7bd2d403-2e11-4740-9806-08d7c8980ee6")
 		(sheetname "/")
 		(sheetfile "misrc_v2.5.kicad_sch")
-		(attr exclude_from_pos_files dnp)
+		(attr exclude_from_pos_files dnp exclude_from_bom)
 		(fp_poly
 			(pts
 				(xy 1.79946 -1.45803) (xy 1.842711 -1.471245) (xy 1.870558 -1.487941) (xy 1.879629 -1.501145) (xy 1.877132 -1.516797)

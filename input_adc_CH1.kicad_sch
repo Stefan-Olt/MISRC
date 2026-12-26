@@ -10243,7 +10243,7 @@
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(dnp yes)
 		(uuid "23e069de-8d7a-4338-97af-8ab71d2c782a")
@@ -10376,7 +10376,7 @@
 		(at 113.03 30.48 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "2419bcbc-e738-43ef-ad76-49421e5f20e7")
@@ -10425,8 +10425,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 113.03 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 115.57 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10443,7 +10452,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 113.03 30.48 0)
 			(effects
 				(font
@@ -10452,7 +10461,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 113.03 30.48 0)
 			(effects
 				(font
@@ -11133,7 +11142,7 @@
 		(at 113.03 101.6 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "297416c2-6899-494b-b514-9f56edb65fd3")
@@ -11182,8 +11191,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C277513"
 			(at 113.03 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CC0603CRNPO9BN1R0"
+			(at 115.57 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11200,7 +11218,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Tolerance" ""
+		(property "Max Tolerance" "0.25pF"
 			(at 113.03 101.6 0)
 			(effects
 				(font
@@ -11209,7 +11227,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Optional DNP feedback tuning cap (0603 C0G/NP0, Yageo)"
 			(at 113.03 101.6 0)
 			(effects
 				(font
@@ -12647,7 +12665,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 184.912 68.58 90)
 			(effects
 				(font
@@ -12974,7 +12992,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 145.542 66.04 90)
 			(effects
 				(font
@@ -13290,7 +13308,7 @@
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(dnp yes)
 		(uuid "4a91a223-54bb-482e-a5ea-22a3561d691f")
@@ -15344,7 +15362,7 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "71e0e3a8-6ce9-4edc-870d-7c7f37e1b5cd")
@@ -15880,7 +15898,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 170.942 66.04 90)
 			(effects
 				(font
@@ -16560,7 +16578,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 170.942 68.58 90)
 			(effects
 				(font
@@ -18119,7 +18137,7 @@
 				)
 			)
 		)
-		(property "Value" "620nF"
+		(property "Value" "620nH"
 			(at 145.542 68.834 90)
 			(effects
 				(font
@@ -22548,7 +22566,7 @@
 				)
 			)
 		)
-		(property "Value" "560nF"
+		(property "Value" "560nH"
 			(at 184.912 66.04 90)
 			(effects
 				(font
