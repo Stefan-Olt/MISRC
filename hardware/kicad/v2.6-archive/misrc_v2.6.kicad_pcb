@@ -180172,14 +180172,6 @@
 		(uuid "7324adc1-ea52-4c74-aeb1-1e9d98be87e9")
 	)
 	(segment
-		(start 156.846 129.5748)
-		(end 156.8744 129.6032)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "+5Vpcm")
-		(uuid "b24554ff-02a2-4ac9-bd45-792f3cd904c0")
-	)
-	(segment
 		(start 158.959398 129.5464)
 		(end 156.559401 129.5464)
 		(width 1.2)
@@ -180291,15 +180283,6 @@
 		(layer "F.Cu")
 		(net "+5Vpcm")
 		(uuid "a525e951-8f17-4ac1-8989-0e586540f0dd")
-	)
-	(arc
-		(start 156.846 129.5748)
-		(mid 156.814542 129.55378)
-		(end 156.777436 129.5464)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "+5Vpcm")
-		(uuid "deb2380b-44c3-46ef-93a3-8b148a7de297")
 	)
 	(segment
 		(start 159.253459 124.9056)

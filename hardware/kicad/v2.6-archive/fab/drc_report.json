@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-26T14:48:53",
+    "date": "2026-12-26T15:17:34",
     "ignored_checks": [
         {
             "description": "Drilled hole too close to other hole",
@@ -4331,21 +4331,6 @@
             ],
             "severity": "warning",
             "type": "missing_courtyard"
-        },
-        {
-            "description": "Track has unconnected end",
-            "items": [
-                {
-                    "description": "Track [+5Vpcm] on F.Cu, length 0,0402 mm",
-                    "pos": {
-                        "x": 156.846,
-                        "y": 129.5748
-                    },
-                    "uuid": "b24554ff-02a2-4ac9-bd45-792f3cd904c0"
-                }
-            ],
-            "severity": "warning",
-            "type": "track_dangling"
         },
         {
             "comment": "",
