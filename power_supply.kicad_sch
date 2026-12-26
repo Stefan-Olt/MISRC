@@ -1375,11 +1375,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -7.62 5.08 0)
+				(pin input line
+					(at -10.16 5.08 0)
 					(length 2.54)
-					(hide yes)
-					(name "NC"
+					(name "FC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2419,6 +2418,12 @@
 		(at 170.18 44.45)
 		(uuid "f0432bfa-0736-42dd-bd0c-68aefa4d7e32")
 	)
+	(junction
+		(at 16.51 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56b82398-c341-42ad-a851-965e1b47aef8")
+	)
 	(wire
 		(pts
 			(xy 140.97 44.45) (xy 140.97 46.99)
@@ -2971,7 +2976,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 36.83) (xy 16.51 63.5)
+			(xy 16.51 36.83) (xy 16.51 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3637,7 +3642,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Pin 1 (FC) tied to +5V (pin 8): 150 kHz osc / ~75 kHz switching (above audio band)"
 			(at 26.67 71.12 0)
 			(effects
 				(font
