@@ -7372,7 +7372,7 @@
 		(uuid "e0d030a3-b80c-4a7c-bee1-44c027ff6df0")
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 213.36 35.56 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7390,7 +7390,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 213.36 30.48 0)
 			(effects
 				(font
@@ -8118,7 +8118,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 35.56 115.57 0)
 		(mirror y)
 		(unit 1)
@@ -8136,7 +8136,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 35.56 120.65 0)
 			(effects
 				(font
@@ -8448,7 +8448,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 252.73 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8466,7 +8466,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 252.73 48.26 0)
 			(effects
 				(font
@@ -8646,7 +8646,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 57.15 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8664,7 +8664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 57.15 96.52 0)
 			(effects
 				(font
@@ -9108,7 +9108,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 171.45 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9126,7 +9126,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 171.45 146.05 0)
 			(effects
 				(font
@@ -9174,7 +9174,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 186.69 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9191,7 +9191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 186.944 85.852 0)
 			(effects
 				(font
@@ -9239,7 +9239,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 160.02 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9256,7 +9256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 160.02 46.99 0)
 			(effects
 				(font
@@ -9453,7 +9453,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 73.66 118.11 0)
 		(mirror y)
 		(unit 1)
@@ -9471,7 +9471,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 73.66 123.19 0)
 			(effects
 				(font
@@ -12008,7 +12008,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 78.74 82.55 0)
 		(mirror x)
 		(unit 1)
@@ -12026,7 +12026,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 74.93 78.74 0)
 			(effects
 				(font
@@ -12206,7 +12206,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 26.67 115.57 0)
 		(mirror y)
 		(unit 1)
@@ -12224,7 +12224,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 26.67 120.65 0)
 			(effects
 				(font
@@ -12535,7 +12535,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 241.3 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12553,7 +12553,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 241.3 48.26 0)
 			(effects
 				(font
@@ -12601,7 +12601,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 67.31 118.11 0)
 		(mirror y)
 		(unit 1)
@@ -12619,7 +12619,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 67.31 123.19 0)
 			(effects
 				(font
@@ -12797,7 +12797,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 226.06 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12815,7 +12815,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 226.06 48.26 0)
 			(effects
 				(font
@@ -12863,7 +12863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 137.16 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12880,7 +12880,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 137.16 46.99 0)
 			(effects
 				(font
@@ -12928,7 +12928,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 226.06 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12946,7 +12946,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 226.06 71.12 0)
 			(effects
 				(font
@@ -13256,7 +13256,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 154.94 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13273,7 +13273,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 154.94 46.99 0)
 			(effects
 				(font
@@ -14285,7 +14285,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 22.86 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14302,7 +14302,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 23.114 34.29 0)
 			(effects
 				(font
@@ -14490,7 +14490,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 275.59 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14508,7 +14508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 275.59 48.26 0)
 			(effects
 				(font
@@ -14754,7 +14754,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 213.36 58.42 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14772,7 +14772,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 213.36 53.34 0)
 			(effects
 				(font
@@ -15084,7 +15084,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 72.39 54.61 0)
 		(mirror x)
 		(unit 1)
@@ -15102,7 +15102,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 72.136 50.546 0)
 			(effects
 				(font
@@ -17682,7 +17682,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 186.69 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17699,7 +17699,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 186.69 46.99 0)
 			(effects
 				(font
@@ -17879,7 +17879,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 137.16 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17896,7 +17896,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 137.414 85.852 0)
 			(effects
 				(font
@@ -18830,7 +18830,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 171.45 119.38 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18848,7 +18848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 167.64 119.38 90)
 			(effects
 				(font
@@ -18897,7 +18897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 83.82 118.11 0)
 		(mirror y)
 		(unit 1)
@@ -18915,7 +18915,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 83.82 123.19 0)
 			(effects
 				(font
@@ -19096,7 +19096,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 205.74 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19114,7 +19114,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 205.74 156.21 0)
 			(effects
 				(font
@@ -19227,7 +19227,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 111.76 40.64 0)
 		(mirror x)
 		(unit 1)
@@ -19246,7 +19246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 111.76 35.56 0)
 			(effects
 				(font
@@ -19294,7 +19294,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 24.13 48.26 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19312,7 +19312,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 20.32 48.26 90)
 			(effects
 				(font
@@ -19978,7 +19978,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 154.94 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19995,7 +19995,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 155.194 85.852 0)
 			(effects
 				(font
@@ -20043,7 +20043,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 160.02 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20060,7 +20060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 160.782 86.106 0)
 			(effects
 				(font
@@ -20576,7 +20576,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 200.66 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20594,7 +20594,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 200.66 156.21 0)
 			(effects
 				(font
@@ -22057,7 +22057,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 190.5 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22075,7 +22075,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 190.5 156.21 0)
 			(effects
 				(font
@@ -22980,7 +22980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 173.99 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22997,7 +22997,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 174.244 85.852 0)
 			(effects
 				(font
@@ -23634,7 +23634,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 27.94 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23652,7 +23652,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 27.94 83.82 0)
 			(effects
 				(font
@@ -23700,7 +23700,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 173.99 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23717,7 +23717,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 173.99 46.99 0)
 			(effects
 				(font
@@ -23895,7 +23895,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 49.53 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23913,7 +23913,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 49.53 76.2 0)
 			(effects
 				(font
@@ -23961,7 +23961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 222.25 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23979,7 +23979,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 222.25 156.21 0)
 			(effects
 				(font
@@ -24027,7 +24027,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 53.34 33.02 0)
 		(mirror x)
 		(unit 1)
@@ -24045,7 +24045,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 53.34 29.21 0)
 			(effects
 				(font

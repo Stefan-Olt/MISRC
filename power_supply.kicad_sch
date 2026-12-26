@@ -4860,7 +4860,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GNDA")
+		(lib_id "power:GND")
 		(at 146.05 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4878,7 +4878,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GNDA"
+		(property "Value" "GND"
 			(at 146.05 83.82 0)
 			(effects
 				(font
