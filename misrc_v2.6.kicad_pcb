@@ -3793,7 +3793,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "ce5d83d1-4f0b-4f13-9664-b496ce615326")
@@ -3830,7 +3830,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3843,7 +3843,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3854,6 +3854,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -3882,7 +3891,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3908,7 +3917,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9502,7 +9511,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "6cd7bfdf-bd93-41cf-a60f-9ea3fb0c45aa")
@@ -9539,7 +9548,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9552,7 +9561,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9563,6 +9572,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -9591,7 +9609,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9617,7 +9635,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19237,7 +19255,7 @@
 				)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 0 7.35 0)
 			(layer "F.Fab")
 			(uuid "ec3515f6-b8db-4420-8465-c53684fe0cfc")
@@ -19274,7 +19292,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19287,7 +19305,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19326,7 +19344,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19352,7 +19370,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20424,7 +20442,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "a4590a23-c39b-4bea-91ce-0b278c449545")
@@ -20461,7 +20479,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20474,7 +20492,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20485,6 +20503,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -20513,7 +20540,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20539,7 +20566,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22286,7 +22313,7 @@
 				)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 0 7.35 0)
 			(layer "F.Fab")
 			(uuid "63e9779a-e009-4510-abc6-df0303548e99")
@@ -22323,7 +22350,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22336,7 +22363,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22375,7 +22402,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22401,7 +22428,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28857,7 +28884,7 @@
 				)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 0 7.35 0)
 			(layer "F.Fab")
 			(uuid "3e76bdcc-8b4e-4465-b288-397788ae0c53")
@@ -28894,7 +28921,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28907,7 +28934,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28946,7 +28973,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28972,7 +28999,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31926,7 +31953,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "ef8b1fe1-254d-4203-a02f-46c82785f2e2")
@@ -31963,7 +31990,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31976,7 +32003,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31987,6 +32014,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -32015,7 +32051,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32041,7 +32077,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36043,7 +36079,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "62bebd10-5729-4c9f-85ef-cbff3cadaff3")
@@ -36080,7 +36116,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36093,7 +36129,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36104,6 +36140,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -36132,7 +36177,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36158,7 +36203,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46906,7 +46951,7 @@
 				)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 0 7.35 0)
 			(layer "F.Fab")
 			(uuid "a30d58c6-4973-4fda-8743-0916d66ed8f2")
@@ -46943,7 +46988,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46956,7 +47001,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46995,7 +47040,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47021,7 +47066,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55644,7 +55689,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 0)
 			(layer "F.Fab")
 			(uuid "ca5e0955-4c75-4069-90f9-b8b2b1748e63")
@@ -55681,7 +55726,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55694,7 +55739,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55705,6 +55750,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -55733,7 +55787,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55759,7 +55813,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59042,7 +59096,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "48f7714b-0023-42d5-98d6-1f9dd87d7bbc")
@@ -59079,7 +59133,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59092,7 +59146,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59103,6 +59157,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -59131,7 +59194,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59157,7 +59220,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70719,7 +70782,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 0.1 1.9 90)
 			(layer "F.Fab")
 			(uuid "5c9d7ee5-e147-4684-9811-4c6f4007b9df")
@@ -70756,7 +70819,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70769,7 +70832,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70780,6 +70843,15 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 0.1 1.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "FT Rotation Offset" ""
@@ -70808,7 +70880,7 @@
 				)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -70834,7 +70906,7 @@
 				)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")

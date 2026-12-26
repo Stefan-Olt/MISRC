@@ -7529,7 +7529,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 142.748 52.5144 90)
 			(effects
 				(font
@@ -7565,7 +7565,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 148.59 55.88 90)
 			(effects
 				(font
@@ -7574,8 +7574,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 148.59 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 142.748 52.5144 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7601,7 +7610,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 148.59 55.88 90)
 			(effects
 				(font
@@ -7619,7 +7628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 148.59 55.88 90)
 			(effects
 				(font
@@ -12833,7 +12842,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 158.75 82.7404 90)
 			(effects
 				(font
@@ -12869,7 +12878,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 158.75 78.74 90)
 			(effects
 				(font
@@ -12878,8 +12887,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 158.75 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 158.75 82.7404 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12905,7 +12923,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 158.75 78.74 90)
 			(effects
 				(font
@@ -12923,7 +12941,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 158.75 78.74 90)
 			(effects
 				(font
@@ -13230,7 +13248,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 147.828 83.6296 90)
 			(effects
 				(font
@@ -13266,7 +13284,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 148.59 78.74 90)
 			(effects
 				(font
@@ -13275,8 +13293,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 148.59 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 147.828 83.6296 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13302,7 +13329,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 148.59 78.74 90)
 			(effects
 				(font
@@ -13320,7 +13347,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 148.59 78.74 90)
 			(effects
 				(font
@@ -18900,7 +18927,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54"
+		(property "Value" "BAS70WS"
 			(at 164.846 52.6416 90)
 			(effects
 				(font
@@ -18936,7 +18963,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54H"
+		(property "Manufacturer_Part_Number" "BAS70WS"
 			(at 158.75 55.88 90)
 			(effects
 				(font
@@ -18945,8 +18972,17 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C5381403"
+		(property "LCSC Part #" "C77312"
 			(at 158.75 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "JSCJ"
+			(at 164.846 52.6416 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18972,7 +19008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "Low-capacitance (<=2pF) Schottky clamp inside LC filter (pin-compatible SOD-323)"
 			(at 158.75 55.88 90)
 			(effects
 				(font
@@ -18990,7 +19026,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "BAT54H"
 			(at 158.75 55.88 90)
 			(effects
 				(font

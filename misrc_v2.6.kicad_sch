@@ -10184,7 +10184,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 142.24 138.43 0)
 			(effects
 				(font
@@ -10220,7 +10220,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 140.97 121.92 0)
 			(effects
 				(font
@@ -10229,7 +10229,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 140.97 121.92 0)
 			(effects
 				(font
@@ -10256,7 +10256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 140.97 121.92 0)
 			(effects
 				(font
@@ -10274,7 +10274,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 140.97 121.92 0)
 			(effects
 				(font
@@ -14731,7 +14731,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 175.006 95.25 0)
 			(effects
 				(font
@@ -14767,7 +14767,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 173.99 78.74 0)
 			(effects
 				(font
@@ -14776,7 +14776,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 173.99 78.74 0)
 			(effects
 				(font
@@ -14803,7 +14803,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 173.99 78.74 0)
 			(effects
 				(font
@@ -14821,7 +14821,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 173.99 78.74 0)
 			(effects
 				(font
@@ -18215,7 +18215,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 174.752 52.07 0)
 			(effects
 				(font
@@ -18251,7 +18251,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 173.99 35.56 0)
 			(effects
 				(font
@@ -18260,7 +18260,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 173.99 35.56 0)
 			(effects
 				(font
@@ -18287,7 +18287,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 173.99 35.56 0)
 			(effects
 				(font
@@ -18305,7 +18305,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 173.99 35.56 0)
 			(effects
 				(font
@@ -18880,7 +18880,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74VHC541"
+		(property "Value" "74LVC541"
 			(at 141.986 187.96 0)
 			(effects
 				(font
@@ -18916,7 +18916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "74VHC541D,118"
+		(property "Manufacturer_Part_Number" "74LVC541AD,112"
 			(at 140.97 171.45 0)
 			(effects
 				(font
@@ -18925,7 +18925,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part #" "C549133"
+		(property "LCSC Part #" "C548806"
 			(at 140.97 171.45 0)
 			(effects
 				(font
@@ -18952,7 +18952,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Selection Note" ""
+		(property "Part Selection Note" "3.3V-native pin-compatible SOIC-20W (tpd max 5.1-6.5ns, +-24mA, 5.5V-tol inputs)"
 			(at 140.97 171.45 0)
 			(effects
 				(font
@@ -18970,7 +18970,7 @@
 				(hide yes)
 			)
 		)
-		(property "Alternative Part" ""
+		(property "Alternative Part" "74VHC541D,118"
 			(at 140.97 171.45 0)
 			(effects
 				(font
