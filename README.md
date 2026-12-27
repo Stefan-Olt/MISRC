@@ -1,5 +1,8 @@
 # MISRC - Multi Input Simultaneous Raw RF Capture
 
+> [!NOTE]
+> **Branch `misrc-v2.6`:** Adds the cleaned, JLCPCB/DigiKey-ready **MISRC V2.6** revision under [`hardware/kicad/v2.6-archive/`](hardware/kicad/v2.6-archive/README.md) with synchronized exports in [`hardware/gerber/v2.6/`](hardware/gerber/v2.6/), [`hardware/bill_of_materials/v2.6/`](hardware/bill_of_materials/v2.6/), and [`hardware/PDF/v2.6/`](hardware/PDF/v2.6/). See [`hardware/HISTORY.md`](hardware/HISTORY.md) for the full changelog. Upstream V2.5 (`hardware/kicad/dev/`) remains untouched for reference.
+
 [Hardware](#hardware-features) - [Firmware](#firmware-tang-nano-20k) - [Software](#software) - [Usage example](#capture--usage-example)
 
 <picture>
@@ -38,7 +41,7 @@ Possible capture examples:
 - Capture 1x S-Video (Y & C)
 - Capture Video RF and HiFi RF simultaneously
 - Capture Video RF and CVBS simultaneously
-- Capture 4ch of 24-bit 48khz audio with AUX pins via integrated or external clock-locked ADCs See [MISRC Clockgen]()
+- Capture 4ch of 24-bit audio (clock-locked at **78.125 kHz** = `40 MHz / 512` on V2.5/V2.6 `misrc_capture`; resample offline to 48 kHz if required) with AUX pins via integrated or external clock-locked ADCs See [MISRC Clockgen]()
 
 > [!NOTE]
 > It may be useful for other purposes as well, as it is built as a generic ADC with configurable filtering.
